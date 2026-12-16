@@ -5,7 +5,15 @@
     <description><![CDATA[AI-curated news about tools, technology, and partnerships in scholarly publishing]]></description>
     <link>https://scholarlykitchen.sspnet.org</link>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:55:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:21:47 +0000</lastBuildDate>
+    <item>
+      <title>All Hands, No Judgment: Is AI Really a Team Member?</title>
+      <link>https://scholarlykitchen.sspnet.org/2026/12/16/all-hands-no-judgment-is-ai-really-a-team-member/</link>
+      <description><![CDATA[Could thinking of AI as a team member help us deploy it, and delegate to it, more effectively as a resource? Or is anthropomorphism problematic and irresponsible? The post All Hands, No Judgment: Is AI Really a Team Member? appeared first on The Scholarly Kitchen .]]></description>
+      <pubDate>Wed, 16 Dec 2026 10:30:26 +0000</pubDate>
+      <source url="https://scholarlykitchen.sspnet.org">scholarlykitchen.sspnet.org</source>
+      <guid isPermaLink="true">https://scholarlykitchen.sspnet.org/2026/12/16/all-hands-no-judgment-is-ai-really-a-team-member/</guid>
+    </item>
     <item>
       <title>The Preprinters Don’t Care</title>
       <link>https://www.the-geyser.com/the-preprinters-dont-care/</link>
@@ -397,14 +405,6 @@
       <pubDate>Fri, 23 Oct 2026 09:30:01 +0000</pubDate>
       <source url="https://scholarlykitchen.sspnet.org">scholarlykitchen.sspnet.org</source>
       <guid isPermaLink="true">https://scholarlykitchen.sspnet.org/2026/10/23/guest-post-improving-openalex-data-why-publishers-should-help-authors-improve-the-scholarly-record/</guid>
-    </item>
-    <item>
-      <title>AI Review Paper Is Plain Quackers</title>
-      <link>https://www.the-geyser.com/ai-review-paper-is-plain-quackers/</link>
-      <description><![CDATA[Two Harvard social science geeks get it all wrong, and accidentally self-sabotage]]></description>
-      <pubDate>Fri, 23 Oct 2026 14:12:00 +0000</pubDate>
-      <source url="https://the-geyser.com">the-geyser.com</source>
-      <guid isPermaLink="true">https://www.the-geyser.com/ai-review-paper-is-plain-quackers/</guid>
     </item>
   </channel>
 </rss>
