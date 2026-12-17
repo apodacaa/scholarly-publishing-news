@@ -5,7 +5,31 @@
     <description><![CDATA[AI-curated news about tools, technology, and partnerships in scholarly publishing]]></description>
     <link>https://scholarlykitchen.sspnet.org</link>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:21:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:05:20 +0000</lastBuildDate>
+    <item>
+      <title>“This Story Has It All”</title>
+      <link>https://www.the-geyser.com/this-story-has-it-all/</link>
+      <description><![CDATA[Tech, science, scandal, and prestige makes headlines, but does it make sense?]]></description>
+      <pubDate>Wed, 16 Dec 2026 13:02:54 +0000</pubDate>
+      <source url="https://the-geyser.com">the-geyser.com</source>
+      <guid isPermaLink="true">https://www.the-geyser.com/this-story-has-it-all/</guid>
+    </item>
+    <item>
+      <title>Take a picture, it lasts longer</title>
+      <link>https://www.404media.co/take-a-picture-it-lasts-longer/</link>
+      <description><![CDATA[A big announcement from Kodak, this week's pod, cool news out of Toronto and more.]]></description>
+      <pubDate>Wed, 16 Dec 2026 16:20:19 +0000</pubDate>
+      <source url="https://404media.co">404media.co</source>
+      <guid isPermaLink="true">https://www.404media.co/take-a-picture-it-lasts-longer/</guid>
+    </item>
+    <item>
+      <title>‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat</title>
+      <link>https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/</link>
+      <description><![CDATA[New scanning techniques and machines are making microfilm archives more accessible.]]></description>
+      <pubDate>Wed, 16 Dec 2026 14:45:02 +0000</pubDate>
+      <source url="https://404media.co">404media.co</source>
+      <guid isPermaLink="true">https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/</guid>
+    </item>
     <item>
       <title>All Hands, No Judgment: Is AI Really a Team Member?</title>
       <link>https://scholarlykitchen.sspnet.org/2026/12/16/all-hands-no-judgment-is-ai-really-a-team-member/</link>
@@ -381,30 +405,6 @@
       <pubDate>Tue, 27 Oct 2026 09:30:06 +0000</pubDate>
       <source url="https://scholarlykitchen.sspnet.org">scholarlykitchen.sspnet.org</source>
       <guid isPermaLink="true">https://scholarlykitchen.sspnet.org/2026/10/27/mcp-discovery/</guid>
-    </item>
-    <item>
-      <title>OA Expanded “Publish or Perish”</title>
-      <link>https://www.the-geyser.com/oa-expanded-publish-or-perish/</link>
-      <description><![CDATA[Like so many consequences of open science, “unintended” seems like weak tea]]></description>
-      <pubDate>Tue, 27 Oct 2026 10:13:00 +0000</pubDate>
-      <source url="https://the-geyser.com">the-geyser.com</source>
-      <guid isPermaLink="true">https://www.the-geyser.com/oa-expanded-publish-or-perish/</guid>
-    </item>
-    <item>
-      <title>Guest Post — When Research Integrity Fails, the Entire System Follows</title>
-      <link>https://scholarlykitchen.sspnet.org/2026/10/26/guest-post-when-research-integrity-fails-the-entire-system-follows/</link>
-      <description><![CDATA[Leadership in academia, publishing, funding, and across the supply chain must coordinate efforts to address research integrity. It is this collective responsibility that will restore and protect the credibility of research. The post Guest Post — When Research Integrity Fails, the Entire System Follows appeared first on The Scholarly Kitchen .]]></description>
-      <pubDate>Mon, 26 Oct 2026 09:30:26 +0000</pubDate>
-      <source url="https://scholarlykitchen.sspnet.org">scholarlykitchen.sspnet.org</source>
-      <guid isPermaLink="true">https://scholarlykitchen.sspnet.org/2026/10/26/guest-post-when-research-integrity-fails-the-entire-system-follows/</guid>
-    </item>
-    <item>
-      <title>Guest Post — Improving OpenAlex Data: Why Publishers Should Help Authors Improve the Scholarly Record</title>
-      <link>https://scholarlykitchen.sspnet.org/2026/10/23/guest-post-improving-openalex-data-why-publishers-should-help-authors-improve-the-scholarly-record/</link>
-      <description><![CDATA[Today's guest post is a call to action in support of OpenAlex and its role in author disambiguation. The post Guest Post — Improving OpenAlex Data: Why Publishers Should Help Authors Improve the Scholarly Record appeared first on The Scholarly Kitchen .]]></description>
-      <pubDate>Fri, 23 Oct 2026 09:30:01 +0000</pubDate>
-      <source url="https://scholarlykitchen.sspnet.org">scholarlykitchen.sspnet.org</source>
-      <guid isPermaLink="true">https://scholarlykitchen.sspnet.org/2026/10/23/guest-post-improving-openalex-data-why-publishers-should-help-authors-improve-the-scholarly-record/</guid>
     </item>
   </channel>
 </rss>
