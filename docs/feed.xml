@@ -5,7 +5,15 @@
     <description><![CDATA[AI-curated news about tools, technology, and partnerships in scholarly publishing]]></description>
     <link>https://scholarlykitchen.sspnet.org</link>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:05:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:32:00 +0000</lastBuildDate>
+    <item>
+      <title>Guest Post — The ‘Amazonification’ of Scholarly Publishing: Are Authors and Editors Becoming Platform Customers?</title>
+      <link>https://scholarlykitchen.sspnet.org/2026/12/17/guest-post-the-amazonification-of-scholarly-publishing-are-authors-and-editors-becoming-platform-customers/</link>
+      <description><![CDATA[Are publishing platforms expected to deliver Amazon-like experiences? With self-service access, real-time status updates, personalized experiences, and actionable insights? The post Guest Post — The ‘Amazonification’ of Scholarly Publishing: Are Authors and Editors Becoming Platform Customers? appeared first on The Scholarly Kitchen .]]></description>
+      <pubDate>Thu, 17 Dec 2026 10:30:55 +0000</pubDate>
+      <source url="https://scholarlykitchen.sspnet.org">scholarlykitchen.sspnet.org</source>
+      <guid isPermaLink="true">https://scholarlykitchen.sspnet.org/2026/12/17/guest-post-the-amazonification-of-scholarly-publishing-are-authors-and-editors-becoming-platform-customers/</guid>
+    </item>
     <item>
       <title>“This Story Has It All”</title>
       <link>https://www.the-geyser.com/this-story-has-it-all/</link>
@@ -397,14 +405,6 @@
       <pubDate>Wed, 28 Oct 2026 09:08:00 +0000</pubDate>
       <source url="https://the-geyser.com">the-geyser.com</source>
       <guid isPermaLink="true">https://www.the-geyser.com/how-a-preprint-lie-is-maintained/</guid>
-    </item>
-    <item>
-      <title>Who Keeps the Catalog of Connectors? The Coming MCP Discovery Problem</title>
-      <link>https://scholarlykitchen.sspnet.org/2026/10/27/mcp-discovery/</link>
-      <description><![CDATA[Libraries and their vendor partners can build registries and metadata feeds that make MCP connectors for scholarly content findable, accessible,  and usable. The post Who Keeps the Catalog of Connectors? The Coming MCP Discovery Problem appeared first on The Scholarly Kitchen .]]></description>
-      <pubDate>Tue, 27 Oct 2026 09:30:06 +0000</pubDate>
-      <source url="https://scholarlykitchen.sspnet.org">scholarlykitchen.sspnet.org</source>
-      <guid isPermaLink="true">https://scholarlykitchen.sspnet.org/2026/10/27/mcp-discovery/</guid>
     </item>
   </channel>
 </rss>
